@@ -15,7 +15,7 @@ public class game extends JFrame implements KeyListener {
     private boolean up, down, left, right; // estado das teclas
     private PontoPanel painel;
 
-    public adws() {
+    public game() {
         super("Janela teste");
         setSize(1280, 720);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -141,6 +141,6 @@ public class game extends JFrame implements KeyListener {
     }
 
     public static void main(String[] args) {
-        SwingUtilities.invokeLater(adws::new);
+        SwingUtilities.invokeLater(game::new);
     }
 }
